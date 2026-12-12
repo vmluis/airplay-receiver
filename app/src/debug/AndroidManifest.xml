@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <!-- Debug-only hook used by the QA scripts to verify live settings changes. -->
+        <receiver
+            android:name=".DebugSettingsReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.airplay.tv.debug.SET_SETTING" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

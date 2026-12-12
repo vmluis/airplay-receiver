@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ============================================================================
+         Paleta y estilos de la pantalla de ajustes avanzados (Android TV, D-pad).
+         Se mantiene separada de values/colors.xml para no tocar los colores base
+         usados por MainActivity.
+         ============================================================================ -->
+
+    <!-- Colores de paneles y superficies -->
+    <color name="settings_panel_stroke">#FF1D2733</color>
+    <color name="settings_card">#FF171E29</color>
+    <color name="settings_card_stroke">#FF223041</color>
+    <color name="settings_row_default">#00000000</color>
+    <color name="settings_row_focus">#FF22303F</color>
+    <color name="settings_row_focus_stroke">@color/accent</color>
+    <color name="settings_nav_selected">#FF182432</color>
+    <color name="settings_nav_focus">#FF1B3A4D</color>
+    <color name="settings_dialog_bg">#FF161D28</color>
+    <color name="settings_dialog_stroke">#FF2C3B4F</color>
+    <color name="settings_seek_track">#FF2A3646</color>
+    <color name="settings_text_dim">#FF7A8798</color>
+    <color name="settings_text_muted">#FF5D6B7E</color>
+    <color name="settings_accent_soft">#334FC3F7</color>
+    <color name="settings_accent_deep">#FF1E6A88</color>
+    <color name="settings_badge_bg">#FF16212D</color>
+    <color name="settings_log_bg">#FF070A0E</color>
+    <color name="settings_primary_button_text">#FF06121A</color>
+    <color name="settings_scrim">#990A0C10</color>
+
+    <!-- Estilo base vacío: los nombres con punto (Settings.X) heredan implícitamente de
+         "Settings" en AAPT2, así que debe existir para que los estilos hijos resuelvan. -->
+    <style name="Settings" />
+
+    <!-- ============================================================ TIPOGRAFÍA -->
+    <style name="Settings.HeaderTitle">
+        <item name="android:textSize">32sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="Settings.HeaderSubtitle">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <style name="Settings.SectionTitle">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="Settings.SectionSubtitle">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+    <style name="Settings.CardTitle">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/accent</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="Settings.RowTitle">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="Settings.RowSummary">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="Settings.RowValue">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/accent</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:gravity">end</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="Settings.NavTitle">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="Settings.NavCaption">
+        <item name="android:textSize">11sp</item>
+        <item name="android:textColor">@color/settings_text_dim</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="Settings.Pill">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:paddingStart">14dp</item>
+        <item name="android:paddingEnd">14dp</item>
+        <item name="android:paddingTop">7dp</item>
+        <item name="android:paddingBottom">7dp</item>
+        <item name="android:background">@drawable/bg_pill</item>
+        <item name="android:gravity">center</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="Settings.InfoLabel">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="Settings.InfoValue">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:gravity">end</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <!-- ============================================================ CONTROLES -->
+    <style name="Settings.Button" parent="@android:style/Widget.Material.Button.Borderless">
+        <item name="android:background">@drawable/bg_button</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:minHeight">50dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:paddingStart">22dp</item>
+        <item name="android:paddingEnd">22dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:focusable">true</item>
+        <item name="android:focusableInTouchMode">true</item>
+        <item name="android:clickable">true</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="Settings.Button.Primary" parent="Settings.Button">
+        <item name="android:background">@drawable/bg_button_primary</item>
+    </style>
+
+    <style name="Settings.SeekBar" parent="@android:style/Widget.Material.SeekBar">
+        <item name="android:progressDrawable">@drawable/bg_seekbar</item>
+        <item name="android:thumb">@drawable/seekbar_thumb</item>
+        <item name="android:minHeight">26dp</item>
+        <item name="android:maxHeight">26dp</item>
+        <item name="android:paddingStart">2dp</item>
+        <item name="android:paddingEnd">2dp</item>
+        <item name="android:splitTrack">false</item>
+    </style>
+
+    <style name="Settings.Input">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textColorHint">@color/settings_text_muted</item>
+        <item name="android:background">@drawable/bg_input</item>
+        <item name="android:paddingStart">18dp</item>
+        <item name="android:paddingEnd">18dp</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="android:singleLine">true</item>
+    </style>
+</resources>

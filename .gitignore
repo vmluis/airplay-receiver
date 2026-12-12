@@ -1,0 +1,35 @@
+# macOS
+.DS_Store
+
+# Gradle / Android
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+captures/
+.cxx/
+.externalNativeBuild/
+
+# Signing material, never committed
+*.jks
+*.keystore
+keystore/release.properties
+
+# Build outputs
+release/
+*.apk
+*.aab
+mapping.txt
+output-metadata.json
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Native build products
+tools/airplay/*.dylib
+tools/crypto/fpv2_ref/fpv2_vectors
+
+# Local working notes, kept out of the repository
+docs/internal/

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AirPlay Receiver</string>
+    <string name="notification_channel_name">Receptor AirPlay</string>
+    <string name="notification_channel_description">Estado del receptor AirPlay en segundo plano</string>
+    <string name="notification_action_stop">Detener receptor</string>
+
+    <!-- ===================================================== Pantalla de ajustes -->
+    <string name="button_settings">Ajustes</string>
+    <string name="settings_title">Ajustes</string>
+    <string name="settings_subtitle">AirPlay Receiver · imagen, vídeo, audio, red y diagnóstico</string>
+    <string name="settings_badge_starting">Receptor: iniciando…</string>
+    <string name="settings_hint_back">ATRÁS · volver</string>
+    <string name="settings_dialog_hint">Elige una opción con el D-pad y pulsa OK</string>
+    <string name="settings_cancel">Cancelar</string>
+    <string name="settings_apply">Aplicar</string>
+    <string name="settings_receiver_name_hint">Nombre visible en AirPlay</string>
+
+    <!-- ================================================ Overlay ajustes rápidos -->
+    <string name="quick_settings_title">Ajustes rápidos</string>
+    <string name="quick_mode">Modo</string>
+    <string name="quick_zoom_out">Zoom -</string>
+    <string name="quick_zoom_in">Zoom +</string>
+    <string name="quick_aspect">Aspecto</string>
+    <string name="quick_center">Centrar</string>
+    <string name="quick_move">MOVER</string>
+    <string name="quick_presets">PRESET</string>
+    <string name="quick_open_settings">Ajustes</string>
+    <string name="quick_close">Cerrar</string>
+    <string name="quick_settings_hint">MENU o ATRÁS cierra este panel · los cambios se aplican al instante · con el panel cerrado las flechas mueven la imagen · OK alterna MOVER/ZOOM · MENU/BACK salen</string>
+    <string name="quick_metrics_placeholder">Latencia —  ·  — Mbps  ·  — fps</string>
+</resources>
