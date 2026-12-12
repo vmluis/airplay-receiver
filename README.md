@@ -141,13 +141,16 @@ an address.
 
 ## Legal and licensing
 
-This project is licensed under the **GNU GPL v3**, because
-`third_party/playfair` is GPL-licensed C from
-[UxPlay](https://github.com/FDH2/UxPlay). That code implements the FairPlay SAP
-key exchange: it unwraps the session media key that the sender transmits during
-the AirPlay `SETUP` handshake. It does not decrypt DRM content and cannot be used
-to bypass FairPlay Streaming. Its own README says as much; read it before
-assuming otherwise.
+This project is licensed under the **GNU AGPL v3**: you can read, run, modify
+and share it, but a distributed version or a network service built on it has to
+publish its source under the same terms.
+
+`third_party/playfair` keeps its own **GPL v3** licence; it is vendored C from
+[UxPlay](https://github.com/FDH2/UxPlay) and the GPL allows combining it with
+AGPL code. That code implements the FairPlay SAP key exchange: it unwraps the
+session media key that the sender transmits during the AirPlay `SETUP` handshake.
+It does not decrypt DRM content and cannot be used to bypass FairPlay Streaming.
+Its own README says as much; read it before assuming otherwise.
 
 AirPlay, FairPlay and Apple TV are trademarks of Apple Inc. This project is not
 affiliated with Apple, is not an Apple-certified receiver, and is meant to mirror
